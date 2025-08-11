@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Advanced Calculator</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+  <div class="calculator">
+    <!-- Header with theme toggle and settings -->
+    <div class="header">
+      <h2>Calculator</h2>
+      <div class="controls">
+        <button class="control-btn" id="soundToggle" title="Toggle Sound">
+          <i class="fas fa-volume-up"></i>
+        </button>
+        <button class="control-btn" id="themeToggle" title="Toggle Theme">
+          <i class="fas fa-sun"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- History and Display Area -->
+    <div class="display-area">
+      <div class="history" id="history"></div>
+      <div class="expression" id="expression"></div>
+      <div class="display" id="display">0</div>
+      <div class="result-gauge">
+        <div class="gauge-bar" id="gaugeBar"></div>
+      </div>
+    </div>
+
+    <!-- Button Grid -->
+    <div class="buttons">
+      <!-- Row 1 -->
+      <button class="btn function" data-action="all-clear">AC</button>
+      <button class="btn function" data-action="clear">C</button>
+      <button class="btn function" data-action="backspace">⌫</button>
+      <button class="btn operator" data-action="divide">÷</button>
+      
+      <!-- Row 2 -->
+      <button class="btn function" data-action="open-paren">(</button>
+      <button class="btn function" data-action="close-paren">)</button>
+      <button class="btn function" data-action="percentage">%</button>
+      <button class="btn operator" data-action="multiply">×</button>
+      
+      <!-- Row 3 -->
+      <button class="btn number" data-action="7">7</button>
+      <button class="btn number" data-action="8">8</button>
+      <button class="btn number" data-action="9">9</button>
+      <button class="btn operator" data-action="subtract">-</button>
+      
+      <!-- Row 4 -->
+      <button class="btn number" data-action="4">4</button>
+      <button class="btn number" data-action="5">5</button>
+      <button class="btn number" data-action="6">6</button>
+      <button class="btn operator" data-action="add">+</button>
+      
+      <!-- Row 5 -->
+      <button class="btn number" data-action="1">1</button>
+      <button class="btn number" data-action="2">2</button>
+      <button class="btn number" data-action="3">3</button>
+      <button class="btn equals" data-action="equals" rowspan="2">=</button>
+      
+      <!-- Row 6 -->
+      <button class="btn number zero" data-action="0">0</button>
+      <button class="btn function" data-action="decimal">.</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
